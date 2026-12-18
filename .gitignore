@@ -1,0 +1,8 @@
+# Raw pre-georeferencing source scans — redundant with georeferences/*.tif
+georeferences/sources/
+
+# GDAL-generated raster stats caches — regenerated automatically, no source value
+*.aux.xml
+
+# All georeferenced rasters — published as GitHub Release assets instead (see README)
+georeferences/*.tif
