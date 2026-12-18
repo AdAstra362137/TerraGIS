@@ -16,9 +16,7 @@ Clone the repo and open `terragis.qgz` in QGIS. Everything — the custom projec
 
 - `terragis.qgz` — the QGIS project.
 - `vector/` — editable vector sources: `continents.geojson`, `terra.geojson`, and the countries/regions pairs (`countries_polygons.geojson` + `countries_data.geojson`, `regions_polygons.geojson` + `regions_data.geojson`), geometry and attributes kept separate and joined by `id` inside the project, same pattern as before, just in plain-text GeoJSON instead of GeoPackage so concurrent edits merge instead of forcing a whole-file conflict. See `CONTRIBUTING.md` before adding new regions.
-- `geojsons/` — **generated exports** (`terra.geojson`, `terratest.geojson`), the merged countries+regions data consumed by the Particracy game. Not hand-edited.
 - `georeferences/` — georeferenced raster backgrounds used as tracing references, plus the hand-digitized line/polygon work built from them. The large rasters themselves (`*.tif`) aren't in git — see "Large files" below.
-- `export/` — rendered map outputs.
 - `projection/` — the custom CRS in portable, non-QGIS-specific forms (see below).
 
 ## Using the Terra Gall Stereographic projection
